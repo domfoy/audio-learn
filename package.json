@@ -1,0 +1,19 @@
+{
+  "name": "audio-learn",
+  "version": "1.0.0",
+  "description": "learn language from content audio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/domfoy/audio-learn.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/domfoy/audio-learn/issues"
+  },
+  "homepage": "https://github.com/domfoy/audio-learn#readme"
+}
